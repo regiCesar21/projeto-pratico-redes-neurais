@@ -1,0 +1,6 @@
+modelo,n_parametros
+mlp,6277125
+cnn1d,305989
+lstm,543237
+gru,408069
+resnet1d,1223557

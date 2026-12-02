@@ -1,0 +1,5 @@
+results/checkpoints/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+results/teste_rapido/

@@ -1,0 +1,6 @@
+classe,exames,entre sementes (CNN 1D),entre sementes (ResNet 1D),CNN 1D x ResNet 1D
+NORM,200,0.819,0.749,0.637
+MI,200,0.711,0.826,0.491
+STTC,200,0.829,0.799,0.707
+CD,200,0.759,0.903,0.569
+HYP,159,0.831,0.848,0.651

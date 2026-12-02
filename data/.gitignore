@@ -1,0 +1,4 @@
+# Base PTB-XL 1.0.3 e cache dos sinais (X_100hz.npy): não versionar.
+# Baixe a base em https://physionet.org/content/ptb-xl/1.0.3/ e extraia o zip nesta pasta.
+*
+!.gitignore
